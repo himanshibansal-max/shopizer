@@ -43,7 +43,7 @@ jobs:
         SPRING_DATASOURCE_PASSWORD: shopizer123
     
     - name: Upload Artifact
-      uses: actions/upload-artifact@v3
+      uses: actions/upload-artifact@v4
       with:
         name: shopizer-app
         path: sm-shop/target/shopizer.jar
@@ -51,7 +51,7 @@ jobs:
     
     - name: Upload Test Reports
       if: always()
-      uses: actions/upload-artifact@v3
+      uses: actions/upload-artifact@v4
       with:
         name: test-reports
         path: |
